@@ -1,0 +1,170 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "title": "men",
+      "prefix": "men",
+      "img": "https://cdn-eu.dynamicyield.com/api/9876644/images/cfb357649428__hp-w12-22032022-h_m-men.jpg"
+    },
+    {
+      "id": 2,
+      "title": "women",
+      "prefix": "women",
+      "img": "https://cdn-eu.dynamicyield.com/api/9876644/images/30d354267a09b__hp-w12-22032022-h_m-women_dresses.jpg"
+    },
+    {
+      "id": 3,
+      "title": "kids",
+      "prefix": "kids",
+      "img": "https://cdn-eu.dynamicyield.com/api/9876644/images/37d243d334c63__hp-w12-22032022-h_m-kids1.jpg"
+    },
+    {
+      "id": 4,
+      "title": "baby",
+      "prefix": "baby",
+      "img": "https://cdn-eu.dynamicyield.com/api/9876644/images/28948d47ae6e8__h_m-w39-28092022-4066c-1x1.jpg"
+    },
+    {
+      "id": 5,
+      "title": "sport",
+      "prefix": "sport",
+      "img": "https://cdn-eu.dynamicyield.com/api/9876644/images/1dda9ae79a671__h_m-w40-06102022-7416b-1x1.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Regular Fit Jersey top",
+      "price": 249,
+      "cat_prefix": "men",
+      "img": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/704917/05/mod03/fnd/IND/fmt/png/teamLIGA-Men's-Regular-Fit-Jersey",
+      "max": 5
+    },
+    {
+      "id": 2,
+      "title": "Regular Fit Jersey top",
+      "price": 229,
+      "cat_prefix": "men",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2zXaOTrb626kiH08fqnTOswLk2yLg_UwRPbCCPI2JGqXDeVHxmk0LGY&s",
+      "max": 4
+    },
+    {
+      "id": 3,
+      "title": "Cotton polo shirt",
+      "price": 200,
+      "cat_prefix": "men",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPASrH7ESTueevSgJ2QYT9BOmaxCOSDQSiHAd4wkU7HyWW3BNTchccrQA&s",
+      "max": 3
+    },
+    {
+      "id": 4,
+      "title": "Cotton t-shirt",
+      "price": 100,
+      "cat_prefix": "women",
+      "img": "https://theclassictshirt.com/cdn/shop/files/DSC02916.png?v=1716658377",
+      "max": 5
+    },
+    {
+      "id": 5,
+      "title": "Sweatshirt shorts",
+      "price": 300,
+      "cat_prefix": "women",
+      "img": "https://d1flfk77wl2xk4.cloudfront.net/Assets/63/252/XXL_p0161925263.jpg",
+      "max": 6
+    },
+    {
+      "id": 6,
+      "title": "Velour top",
+      "price": 300,
+      "cat_prefix": "kids",
+      "img": "https://www.childrensalonoutlet.com/media/catalog/product/cache/0/image/1000x1000/9df78eab33525d08d6e5fb8d27136e95/j/u/juicy-couture-cropped-blue-velour-top-464813-a3390545f170011eb3b78d11e18ac66f62c64d6f.jpg",
+      "max": 5
+    },
+    {
+      "id": 9,
+      "title": "Pile all-in-one suit with ears",
+      "price": 500,
+      "cat_prefix": "baby",
+      "img": "https://media.alshaya.com/adobe/assets/urn:aaid:aem:e2f7758f-0e65-4b24-a39e-2032ad750832/as/EID-0a5d43fb94ff1c4bfe58a390ed545b5beab65717.jpg?preferwebp=true&width=768",
+      "max": 1
+    },
+    {
+      "id": 17,
+      "title": "Regular Fit football shirt",
+      "price": 449,
+      "cat_prefix": "sport",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvAyVhhvOTJIa5EMKVwSzrSIxIq-87QJJHOQ&s",
+      "max": 5
+    }
+  ],
+  "wishlist": [],
+  "users": [
+    {
+      "email": "ahmed@gmail.com",
+      "password": "$2a$10$uzP.ba8I3wzTrP/qFBy5Zu4WKpXFi056AIHcH34jpPuw4VOhR.HM.",
+      "firstName": "ahmed",
+      "lastName": "Mohamed",
+      "confirmPassword": "A7med2001!",
+      "id": 1
+    },
+    {
+      "email": "amira@gmail.com",
+      "password": "$2a$10$te5hSpYK.NrMFzZBHWuDcOO7orc0bnPifh3gHDKVZDfIlkYVkUHo6",
+      "firstName": "amira",
+      "lastName": "Mohamed",
+      "confirmPassword": "A7med2001!",
+      "id": 2
+    }
+  ],
+  "orders": [
+    {
+      "userId": 1,
+      "items": [
+        {
+          "id": 1,
+          "price": 249,
+          "title": "Regular Fit Jersey top",
+          "img": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/704917/05/mod03/fnd/IND/fmt/png/teamLIGA-Men's-Regular-Fit-Jersey",
+          "quantity": 1
+        },
+        {
+          "id": 2,
+          "price": 229,
+          "title": "Regular Fit Jersey top",
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2zXaOTrb626kiH08fqnTOswLk2yLg_UwRPbCCPI2JGqXDeVHxmk0LGY&s",
+          "quantity": 1
+        }
+      ],
+      "subTotal": 478,
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "items": [
+        {
+          "id": 17,
+          "price": 449,
+          "title": "Regular Fit football shirt",
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvAyVhhvOTJIa5EMKVwSzrSIxIq-87QJJHOQ&s",
+          "quantity": 1
+        }
+      ],
+      "subTotal": 449,
+      "id": 2
+    },
+    {
+      "userId": 1,
+      "items": [
+        {
+          "id": 5,
+          "price": 300,
+          "title": "Sweatshirt shorts",
+          "img": "https://d1flfk77wl2xk4.cloudfront.net/Assets/63/252/XXL_p0161925263.jpg",
+          "quantity": 1
+        }
+      ],
+      "subTotal": 300,
+      "id": 3
+    }
+  ]
+}
